@@ -1,0 +1,12 @@
+{
+  "commandes_livrees": 96478,
+  "commandes_sans_articles": 0,
+  "articles": 110197,
+  "evaluations": 96361,
+  "ventes_produits_brl": 13221498.11,
+  "commandes_dates_retard_disponibles": 96470,
+  "commandes_en_retard_jour_calendaire": 6534,
+  "commandes_sans_date_retard": 8,
+  "commandes_sans_delai": 8,
+  "articles_sans_categorie": 1537
+}

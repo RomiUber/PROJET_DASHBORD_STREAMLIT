@@ -18,3 +18,13 @@ Projet d’analyse des données Olist et de création d’un tableau de bord Str
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+L'application utilise les trois fichiers CSV de `data/processed/`. S'ils sont absents, générer d'abord les données préparées depuis les fichiers Olist placés dans `data/raw/` :
+
+```bash
+python -m src.preparation
+```
+
+Le dashboard comprend six rubriques et des filtres par date d'achat, État client et catégorie. Il couvre les commandes livrées ; les ventes portent sur les articles hors frais de livraison. Les définitions et le comportement des filtres sont documentés dans `QUESTIONS_ET_INDICATEURS.md` et `CONCEPTION_DASHBOARD.md`.
+
+La préparation nécessite les fichiers CSV bruts. Le lancement du dashboard nécessite quant à lui les trois CSV préparés. Avant un déploiement, vérifier que les fichiers préparés sont accessibles dans le dépôt et que leur diffusion respecte les conditions du jeu de données.
